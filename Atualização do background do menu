@@ -1,0 +1,27 @@
+kaplay()
+
+loadSprite("BackGround", "assets/sprites/c9d44a5bff4682990406c23b0eb5f71c.webp");
+
+let yAtual = 129;
+
+function BackgroundFontMenu() {
+
+    const BackGround = add([
+        sprite("BackGround"),
+        pos(300, yAtual),
+        anchor("center"),
+    ]);
+
+    yAtual += 170;
+}
+
+BackgroundFontMenu();
+BackgroundFontMenu();
+BackgroundFontMenu();
+BackgroundFontMenu();
+
+const MenuTitle = add([
+    text("Jumping in clouds"),
+    pos(300, 120),
+    anchor("center"),
+]);
